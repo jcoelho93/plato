@@ -1,0 +1,165 @@
+.atl-panel {
+  margin: 16px 0;
+  border: 1px solid var(--borderColor-default, #d1d9e0);
+  border-radius: 6px;
+  background: var(--bgColor-default, #fff);
+  color: var(--fgColor-default, #1f2328);
+  font-size: 14px;
+}
+
+.atl-panel.atl-status-error {
+  padding: 8px 12px;
+}
+
+.atl-header,
+.atl-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+}
+
+.atl-header {
+  justify-content: space-between;
+  background: var(--bgColor-muted, #f6f8fa);
+  border-bottom: 1px solid var(--borderColor-default, #d1d9e0);
+  border-radius: 6px 6px 0 0;
+}
+
+.atl-base {
+  color: var(--fgColor-muted, #59636e);
+  font-family: var(--fontStack-monospace, ui-monospace, SFMono-Regular, Menlo, monospace);
+  font-size: 12px;
+}
+
+.atl-row + .atl-row {
+  border-top: 1px solid var(--borderColor-muted, #d1d9e0b3);
+}
+
+.atl-row-prod {
+  background: var(--bgColor-danger-muted, #ffebe9);
+  box-shadow: inset 3px 0 0 var(--bgColor-danger-emphasis, #cf222e);
+}
+
+.atl-name {
+  font-family: var(--fontStack-monospace, ui-monospace, SFMono-Regular, Menlo, monospace);
+  font-weight: 600;
+}
+
+.atl-spacer {
+  flex: 1;
+}
+
+.atl-badge {
+  padding: 0 7px;
+  border: 1px solid var(--borderColor-default, #d1d9e0);
+  border-radius: 2em;
+  color: var(--fgColor-muted, #59636e);
+  font-size: 12px;
+  line-height: 18px;
+  white-space: nowrap;
+}
+
+.atl-badge-prod {
+  border-color: var(--bgColor-danger-emphasis, #cf222e);
+  background: var(--bgColor-danger-emphasis, #cf222e);
+  color: var(--fgColor-onEmphasis, #fff);
+  font-weight: 600;
+}
+
+.atl-btn {
+  padding: 3px 12px;
+  border: 1px solid var(--button-default-borderColor-rest, #d1d9e0);
+  border-radius: 6px;
+  background: var(--button-default-bgColor-rest, #f6f8fa);
+  color: var(--button-default-fgColor-rest, #25292e);
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 20px;
+  cursor: pointer;
+}
+
+.atl-btn:hover:not(:disabled) {
+  background: var(--button-default-bgColor-hover, #eff2f5);
+}
+
+.atl-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.atl-btn-primary {
+  border-color: transparent;
+  background: var(--button-primary-bgColor-rest, #1f883d);
+  color: var(--button-primary-fgColor-rest, #fff);
+}
+
+.atl-btn-primary:hover:not(:disabled) {
+  background: var(--button-primary-bgColor-hover, #1c8139);
+}
+
+.atl-btn-danger {
+  border-color: var(--bgColor-danger-emphasis, #cf222e);
+  background: var(--bgColor-danger-emphasis, #cf222e);
+  color: var(--fgColor-onEmphasis, #fff);
+}
+
+.atl-btn-danger:hover:not(:disabled) {
+  background: var(--bgColor-danger-emphasis, #cf222e);
+  filter: brightness(0.9);
+}
+
+.atl-status {
+  color: var(--fgColor-muted, #59636e);
+  font-size: 12px;
+  text-align: right;
+}
+
+.atl-status-error {
+  color: var(--fgColor-danger, #d1242f);
+}
+
+.atl-dialog {
+  width: min(440px, calc(100vw - 32px));
+  padding: 20px;
+  border: 1px solid var(--borderColor-default, #d1d9e0);
+  border-radius: 12px;
+  background: var(--bgColor-default, #fff);
+  color: var(--fgColor-default, #1f2328);
+}
+
+.atl-dialog::backdrop {
+  background: rgba(0, 0, 0, 0.5);
+}
+
+.atl-dialog-prod {
+  border: 2px solid var(--bgColor-danger-emphasis, #cf222e);
+}
+
+.atl-dialog h3 {
+  margin: 0 0 8px;
+  font-size: 16px;
+}
+
+.atl-dialog-prod h3 {
+  color: var(--fgColor-danger, #d1242f);
+}
+
+.atl-dialog p {
+  margin: 0 0 12px;
+}
+
+.atl-dialog code {
+  display: block;
+  padding: 8px 12px;
+  border-radius: 6px;
+  background: var(--bgColor-muted, #f6f8fa);
+  font-size: 13px;
+}
+
+.atl-dialog-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-top: 16px;
+}

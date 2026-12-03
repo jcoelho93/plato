@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Plato</title>
+    <style>
+      body {
+        min-width: 420px;
+        padding: 16px;
+        font: 14px/1.5 system-ui, sans-serif;
+      }
+      label {
+        display: block;
+        margin-top: 12px;
+        font-weight: 600;
+      }
+      small {
+        display: block;
+        color: #59636e;
+        font-weight: 400;
+      }
+      textarea,
+      input {
+        box-sizing: border-box;
+        width: 100%;
+        margin-top: 4px;
+        padding: 6px 8px;
+        font: 13px ui-monospace, SFMono-Regular, Menlo, monospace;
+      }
+      button {
+        margin-top: 16px;
+        padding: 4px 14px;
+      }
+      #status {
+        margin-left: 8px;
+        color: #59636e;
+      }
+    </style>
+  </head>
+  <body>
+    <label for="owners">
+      Organizations and repositories
+      <small>One per line: an owner (my-org) or a single repository (my-org/infra).</small>
+    </label>
+    <textarea id="owners" rows="4" placeholder="my-org"></textarea>
+
+    <label for="prodPattern">
+      Production projects
+      <small>Regular expression on the project name. Matches get the red Apply button.</small>
+    </label>
+    <input id="prodPattern" type="text" />
+
+    <button id="save" type="button">Save</button>
+    <span id="status"></span>
+
+    <script src="settings.js"></script>
+    <script src="options.js"></script>
+  </body>
+</html>

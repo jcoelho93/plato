@@ -1,0 +1,29 @@
+version: 3
+
+projects:
+  - name: dev
+    dir: terraform/dev
+    branch: /^dev$/
+    apply_requirements: []
+
+  - name: stage
+    dir: terraform/stage
+    branch: /^stage$/
+
+  - name: prod
+    dir: terraform/prod
+    branch: /^main$/
+
+  - name: shared
+    dir: terraform/shared
+    branch: /^(dev|stage|main)$/
+
+  - name: dns
+    dir: terraform/dns
+    branch: /^main$/
+
+  - name: monitoring
+    dir: terraform/monitoring
+    branch: /^(dev|stage|main)$/
+    autoplan:
+      enabled: false

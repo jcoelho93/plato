@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "Plato: Atlantis buttons for GitHub",
+  "short_name": "Plato",
+  "version": "0.1.0",
+  "description": "Plan and apply Atlantis projects from a GitHub pull request with buttons instead of typed comments.",
+  "permissions": ["storage"],
+  "options_ui": {
+    "page": "src/options.html",
+    "open_in_tab": false
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://github.com/*"],
+      "js": ["vendor/js-yaml.min.js", "src/settings.js", "src/projects.js", "src/content.js"],
+      "css": ["src/panel.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}

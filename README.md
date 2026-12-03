@@ -18,7 +18,8 @@ Atlantis.
 
 ## Install
 
-1. Clone this repo, or unzip a build from `make package`.
+1. Download and unzip the latest build from the
+   [releases page](https://github.com/jcoelho93/plato/releases/latest), or clone this repo.
 2. Open `chrome://extensions`, turn on **Developer mode**, click **Load unpacked** and pick the folder.
 3. Right-click the extension icon, choose **Options** and add your GitHub organization. The panel
    appears nowhere until you do.
